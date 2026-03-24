@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Journey Planner</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+  <main class="main-content">
+    <h1>🚀 Journey Planner</h1>
+
+    <div class="selectors">
+      <select id="source">
+        <option disabled selected>Select Source</option>
+        <option>Delhi</option>
+        <option>Jaipur</option>
+        <option>Agra</option>
+        <option>Lucknow</option>
+        <option>Dehradun</option>
+        <option>Mumbai</option>
+        <option>Bangalore</option>
+        <option>Kolkata</option>
+      </select>
+
+      <select id="destination">
+        <option disabled selected>Select Destination</option>
+        <option>Delhi</option>
+        <option>Jaipur</option>
+        <option>Agra</option>
+        <option>Lucknow</option>
+        <option>Dehradun</option>
+        <option>Mumbai</option>
+        <option>Bangalore</option>
+        <option>Kolkata</option>
+      </select>
+
+      <select id="transportMode">
+        <option value="car">Car 🚗</option>
+        <option value="bike">Bike 🏍️</option>
+        <option value="bus">Bus 🚌</option>
+        <option value="train">Train 🚆</option>
+      </select>
+
+      <button id="findRouteBtn">Find Route</button>
+      <button id="toggleSidebarBtn">Toggle Images</button>
+    </div>
+
+    <div id="result"></div>
+    
+    <div id="map"></div>
+  </main>
+
+  <aside class="sidebar" id="sidebar">
+    <h3>Destination Images</h3>
+    <div id="imageContainer" class="image-container"></div>
+  </aside>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
